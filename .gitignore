@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real API keys)
+.env
+.env.local
+.env.*.local
+
+# Production build
+dist/
+dist-ssr/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.log
